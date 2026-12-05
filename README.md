@@ -32,7 +32,7 @@
 I'm a **Full-Stack & Rust Developer** and **Co-Founder of [Stundz](https://plug.stundz.com)**, based in **Buea, Cameroon** (`@Innova-CM`). I build across **Laravel**, **Angular**, **Vue**, **React**, and **Rust** — turning complex ideas into sleek, high-performance digital experiences, from **mobile-money payment gateways** to **real-time auction systems** and **bare-metal web infrastructure**.
 
 - 🚀 **Co-Founder:** [Stundz](https://plug.stundz.com) (`plug.stundz.com`) — co-founded with [@atekwanaa](https://github.com/atekwanaa)
-- 🦀 **Building:** [Ruvel](https://github.com/Stephan-MC/ruvel) — bringing Laravel's developer experience to async Rust
+- 🦀 **Building:** [Ruvel](https://github.com/ruvel-rs/framework) — bringing Laravel's developer experience to async Rust
 - 🧩 **Open Source:** Contributor to [valet-linux-plus/valet-linux-plus](https://github.com/valet-linux-plus/valet-linux-plus)
 - 🌍 **Based in:** Buea, Cameroon (`@Innova-CM`)
 - 💻 **Daily driver:** Arch Linux + custom Lua [Neovim](https://github.com/Stephan-MC/nvim) setup
@@ -46,84 +46,40 @@ I'm a **Full-Stack & Rust Developer** and **Co-Founder of [Stundz](https://plug.
 > *"The developer experience of Laravel. The uncompromising performance of Rust."*
 
 <p>
-  <a href="https://web-frameworks-benchmark.vercel.app/frameworks/rust/ruvel/">
-    <img src="https://web-frameworks-benchmark.vercel.app/frameworks/rust/ruvel/badge.svg" alt="Web Frameworks Benchmark Global Rank" />
-  </a>
-  <a href="https://web-frameworks-benchmark.vercel.app/frameworks/rust/ruvel/">
-    <img src="https://web-frameworks-benchmark.vercel.app/frameworks/rust/ruvel/badge-language.svg" alt="Web Frameworks Benchmark Rust Rank" />
-  </a>
   <a href="https://crates.io/crates/ruvel">
     <img src="https://img.shields.io/crates/v/ruvel?style=flat-square&logo=rust&color=f97316" alt="Ruvel on Crates.io" />
   </a>
-  <a href="https://github.com/Stephan-MC/ruvel">
-    <img src="https://img.shields.io/github/stars/Stephan-MC/ruvel?style=flat-square&logo=github&label=ruvel&color=f97316" alt="ruvel GitHub stars" />
+  <a href="https://github.com/ruvel-rs/framework">
+    <img src="https://img.shields.io/github/stars/ruvel-rs/framework?style=flat-square&logo=github&label=ruvel-rs%2Fframework&color=f97316" alt="ruvel-rs/framework GitHub stars" />
   </a>
-  <a href="https://github.com/Stephan-MC/ruvel-ui">
-    <img src="https://img.shields.io/github/stars/Stephan-MC/ruvel-ui?style=flat-square&logo=github&label=ruvel-ui&color=ef4444" alt="ruvel-ui GitHub stars" />
+  <a href="https://github.com/ruvel-rs/ruvel">
+    <img src="https://img.shields.io/github/stars/ruvel-rs/ruvel?style=flat-square&logo=github&label=ruvel-rs%2Fruvel&color=ef4444" alt="ruvel-rs/ruvel GitHub stars" />
   </a>
-  <a href="https://github.com/Stephan-MC/ruvel">
+  <a href="https://github.com/ruvel-rs/framework">
     <img src="https://img.shields.io/badge/status-experimental-eab308?style=flat-square" alt="Status: experimental" />
   </a>
 </p>
 
-Built on **Rust (2024 edition)** and **Tokio**, Ruvel pairs Laravel's expressive MVC conventions — radix-tree routing, composable onion-style middleware, a type-keyed IoC service container, and lifecycle service providers — with systems-level speed. On [The Benchmarker](https://web-frameworks-benchmark.vercel.app/frameworks/rust/ruvel/), Ruvel clocks **229,028 req/s** with **0.47 ms P99 latency** and **0 errors** at concurrency 64 (ranked **#18 globally** out of 403 frameworks and **#4 in Rust**).
+Built on **Rust (2024 edition)** and **Tokio**, Ruvel pairs Laravel's expressive MVC conventions — radix-tree routing, composable onion-style middleware, a type-keyed IoC service container, and lifecycle service providers — with bare-metal async HTTP performance.
 
 *(🧪 Early experimental preview — actively evolving and not yet production-ready.)*
 
-🔗 Explore: [`ruvel` core](https://github.com/Stephan-MC/ruvel) · [`ruvel-ui` starter](https://github.com/Stephan-MC/ruvel-ui) · [Live Showcase](https://ruvel-ui.vercel.app) · [crates.io](https://crates.io/crates/ruvel)
+🔗 Explore: [`ruvel-rs/framework` core](https://github.com/ruvel-rs/framework) · [`ruvel-rs/ruvel` starter](https://github.com/ruvel-rs/ruvel) · [Live Showcase](https://ruvel-ui.vercel.app) · [crates.io](https://crates.io/crates/ruvel)
 
 ---
 
-### ⚡ Ruvel Benchmarks & Rankings
+### ⚡ Ruvel HTTP Benchmarks
 
-Tracking Ruvel's performance across independent HTTP benchmark suites. *(Note: Ruvel `0.1.x` is an experimental early preview with a lighter footprint than full-featured production stacks; suites without published results yet are marked `Pending`.)*
+Live rankings across independent HTTP benchmark suites. *(Note: Ruvel `0.1.x` is an experimental early preview.)*
 
-| Benchmarker | Status | Overall Rank | Rust Rank | Throughput | P99 Latency | Source |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **[The Benchmarker](https://web-frameworks-benchmark.vercel.app/frameworks/rust/ruvel/)** | ✅ Published (`2026-11-05`) | **#18 / 403** | **#4 / 33** | **229,028 req/s** *(c64)* | **0.47 ms** | [Results](https://web-frameworks-benchmark.vercel.app/frameworks/rust/ruvel/) |
-| **[HttpArena](https://http-arena.com/)** | ⏳ Pending | Pending | Pending | Pending | Pending | [PR #1792](https://github.com/MDA2AV/HttpArena/pull/1792) |
-| **[TechEmpower](https://www.techempower.com/benchmarks/)** | ⏳ Pending | Pending | Pending | Pending | Pending | [Suite](https://www.techempower.com/benchmarks/) |
+- **🏆 [The Benchmarker](https://web-frameworks-benchmark.vercel.app/frameworks/rust/ruvel/)** *(Web Frameworks Benchmark)*
+  - **Overall:** [![The Benchmarker — Overall Rank](https://web-frameworks-benchmark.vercel.app/frameworks/rust/ruvel/badge.svg)](https://web-frameworks-benchmark.vercel.app/frameworks/rust/ruvel/)
+  - **Rust:** [![The Benchmarker — Rust Rank](https://web-frameworks-benchmark.vercel.app/frameworks/rust/ruvel/badge-language.svg)](https://web-frameworks-benchmark.vercel.app/frameworks/rust/ruvel/)
 
-<details open>
-<summary><strong>🏆 The Benchmarker (Web Frameworks Benchmark) — ✅ Published (2026-11-05)</strong></summary>
-
-Measured across **403 frameworks in 31 languages** using `zrk` at concurrency **64**, **256**, and **512**.
-
-<p align="center">
-  <a href="https://web-frameworks-benchmark.vercel.app/frameworks/rust/ruvel/">
-    <img src="./assets/ruvel-benchmark.svg" alt="Ruvel Benchmark Results on The Benchmarker — Concurrency 64, 256, and 512" width="100%" />
-  </a>
-</p>
-
-</details>
-
-<details>
-<summary><strong>⚔️ HttpArena — ⏳ Pending (PR #1792)</strong></summary>
-
-Submission in progress on [HttpArena](https://http-arena.com/) via [`MDA2AV/HttpArena#1792`](https://github.com/MDA2AV/HttpArena/pull/1792). Results will be populated once benchmark runs are published.
-
-| Benchmark Profile | Throughput | P99 Latency | Rank |
-| :--- | :---: | :---: | :---: |
-| **HTTP/1.1 Baseline** | Pending | Pending | Pending |
-| **JSON Serialization** | Pending | Pending | Pending |
-| **Pipelined / High Concurrency** | Pending | Pending | Pending |
-| **Overall Leaderboard** | Pending | Pending | Pending |
-
-</details>
-
-<details>
-<summary><strong>🧪 TechEmpower Framework Benchmarks — ⏳ Pending</strong></summary>
-
-Tracking inclusion in [TechEmpower Framework Benchmarks](https://www.techempower.com/benchmarks/). Results will be populated once submitted and published.
-
-| Test Type | Throughput | Latency | Rank |
-| :--- | :---: | :---: | :---: |
-| **Plaintext** | Pending | Pending | Pending |
-| **JSON Serialization** | Pending | Pending | Pending |
-| **Single Query** | Pending | Pending | Pending |
-| **Fortunes** | Pending | Pending | Pending |
-
-</details>
+- **⚔️ [HTTP Arena](https://http-arena.com/)** *(HTTP/1.1)*
+  - **Overall (Default):** [![HTTP Arena — H1 Overall](https://img.shields.io/endpoint?url=https://http-arena.com/badge/ruvel/h1.json)](https://http-arena.com/#type=emerging,flagship&tuned=0)
+  - **Rust (Default):** [![HTTP Arena — H1 Rust](https://img.shields.io/endpoint?url=https://http-arena.com/badge/ruvel/h1-rust.json)](https://http-arena.com/#type=emerging,flagship&tuned=0&lang=Rust)
+  - **Overall (With Tuned):** [![HTTP Arena — H1 With Tuned](https://img.shields.io/endpoint?url=https://http-arena.com/badge/ruvel/h1-with-tuned.json)](https://http-arena.com/#type=emerging,flagship&tuned=1)
 
 ---
 
@@ -131,7 +87,7 @@ Tracking inclusion in [TechEmpower Framework Benchmarks](https://www.techempower
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| **[ruvel](https://github.com/Stephan-MC/ruvel)** & **[ruvel-ui](https://github.com/Stephan-MC/ruvel-ui)** | Experimental async Rust web framework shaped after Laravel, plus starter kit & [live showcase](https://ruvel-ui.vercel.app) | `Rust` · `Tokio` · `MVC` |
+| **[ruvel-rs/framework](https://github.com/ruvel-rs/framework)** & **[ruvel-rs/ruvel](https://github.com/ruvel-rs/ruvel)** | Experimental async Rust web framework shaped after Laravel, plus starter kit & [live showcase](https://ruvel-ui.vercel.app) | `Rust` · `Tokio` · `MVC` |
 | **[laravel-pay](https://github.com/Stephan-MC/laravel-pay)** | Laravel integration built on top of the MeSomb Payment Gateway (MTN & Orange Mobile Money) | `PHP` · `Laravel` · `Payments` |
 | **[valet-linux-plus](https://github.com/valet-linux-plus/valet-linux-plus)** *(Contributor)* | Advanced local PHP & Laravel development environment for Linux | `PHP` · `Linux` · `CLI` |
 | **[nvim](https://github.com/Stephan-MC/nvim)** | Personal Neovim configuration crafted in Lua for fast keyboard-driven development | `Lua` · `Neovim` |
@@ -143,7 +99,7 @@ Tracking inclusion in [TechEmpower Framework Benchmarks](https://www.techempower
 
 **Languages**
 
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-CE422B?style=for-the-badge&logo=rust&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
